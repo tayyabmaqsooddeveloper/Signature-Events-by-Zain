@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-obsidian: #070709;
+  --color-charcoal: #0e0e12;
+  --color-onyx: #141419;
+  --color-gold: #d4af6e;
+  --color-gold-light: #f1dca8;
+  --color-gold-deep: #99773d;
+  --color-ivory: #ece7df;
+  --color-taupe: #9e9689;
+}
+
+@layer base {
+  html {
+    background-color: #070709;
+    color: #ece7df;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #070709;
+    color: #ece7df;
+    overflow-x: hidden;
+    letter-spacing: 0.01em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Luxury Metallic Champagne Gold Text Gradient */
+.text-gold-metallic {
+  background: linear-gradient(
+    135deg,
+    #b68d4c 0%,
+    #f5e1b5 28%,
+    #d4af6e 52%,
+    #fff1cc 76%,
+    #a17b3e 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle gold hairline border */
+.border-gold-hairline {
+  border-color: rgba(212, 175, 110, 0.22);
+}
+
+/* 3D Perspective utilities for scroll storytelling */
+.perspective-1600 {
+  perspective: 1600px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Solid translucent dark onyx surface (no backdrop-filter over WebGL canvas) */
+.surface-onyx {
+  background-color: rgba(12, 12, 16, 0.88);
+  border: 1px solid rgba(212, 175, 110, 0.18);
+}
+
+.surface-onyx-strong {
+  background-color: rgba(10, 10, 14, 0.94);
+  border: 1px solid rgba(212, 175, 110, 0.24);
+}
+
+/* Custom gold scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #99773d 0%, #d4af6e 50%, #99773d 100%);
+  border-radius: 3px;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #d4af6e;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
